@@ -20,6 +20,7 @@
     <sdef n="ij"              c="Interjection"/>
     <sdef n="adj"             c="Adjective"/>
     <sdef n="prn"             c="Pronoun"/>
+    <sdef n="punct"           c="Punctuation"/>
 
     <sdef n="attr"            c="Attributive"/>
     <sdef n="top"             c="Toponym"/>
@@ -43,6 +44,7 @@
     <sdef n="ut"              c="Utrum"/>
     <sdef n="f"               c="Feminine"/>
     <sdef n="m"               c="Masculine"/>
+    <sdef n="mi"               c="Masculine inanimate"/>
     <sdef n="un"              c="No gender"/>
 
     <sdef n="sg"              c="Singular"/>
@@ -97,12 +99,10 @@
 
    <section id="main" type="standard">
       <!-- Define entries within <e> here. -->
-      <!-- example:
-           <e><p><l>house<s n="n"/></l><r>casa<s n="n"/><s n="f"/></r></p></e>
-      -->
+           <e><p><l>talo<s n="n"/></l><r>dom<s n="n"/><s n="mi"/></r></p></e>
 
-      <e><re>[.\?;:!…¿¶]</re><p><l><s n="sent"/></l><r><s n="sent"/></r></p></e>
-      <e><re>,</re>          <p><l><s n="cm"/></l>  <r><s n="cm"/></r></p></e>
+      <e><re>[.\?;:!…¿¶]</re><p><l><s n="punct"/></l><r><s n="sent"/></r></p></e>
+      <e><re>,</re>          <p><l><s n="punct"/></l>  <r><s n="cm"/></r></p></e>
    </section>
 </dictionary>
 

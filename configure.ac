@@ -1,4 +1,4 @@
-AC_PREREQ(2.52)
+C_PREREQ(2.52)
 
 AC_INIT([Apertium Finnish-Polish], [0.1.0], [https://github.com/apertium/apertium-fin-pol/issues], [apertium-fin-pol], [https://wiki.apertium.org/wiki/Apertium-fin-pol])
 AM_INIT_AUTOMAKE
