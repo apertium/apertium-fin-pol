@@ -1,0 +1,10 @@
+{
+    "fin-pol": {
+        "input": "fin-pol-input.txt",
+        "mode": "fin-pol"
+    },
+    "pol-fin": {
+        "input": "pol-fin-input.txt",
+        "mode": "pol-fin"
+    }
+}

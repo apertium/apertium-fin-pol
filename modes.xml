@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modes>
+
+  <!-- fin → pol -->
+
+  <mode name="fin-pol" install="yes" gendebug="yes">
+    <pipeline>
+
+      <program name="lt-proc -w">
+        <file name="fin-pol.automorf.bin"/>
+      </program>
+
+
+      <program name="cg-proc -w -1 -n">
+        <file name="fin-pol.rlx.bin"/>
+      </program>
+      <program name="apertium-pretransfer"/>
+      <program name="lt-proc -b">
+        <file name="fin-pol.autobil.bin"/>
+      </program>
+      <program name="lrx-proc -m">
+        <file name="fin-pol.autolex.bin"/>
+      </program>
+
+
+      <program name="rtx-proc">
+        <file name="fin-pol.rtx.bin"/>
+      </program>
+
+      <program name="lt-proc $1">
+        <file name="fin-pol.autogen.bin"/>
+      </program>
+      <program name="lt-proc -p">
+        <file name="fin-pol.autopgen.bin"/>
+      </program>
+    </pipeline>
+  </mode>
+
+  <!-- pol → fin -->
+
+  <mode name="pol-fin" install="yes" gendebug="yes">
+    <pipeline>
+
+      <program name="lt-proc -w">
+        <file name="pol-fin.automorf.bin"/>
+      </program>
+
+
+      <program name="cg-proc -w -1 -n">
+        <file name="pol-fin.rlx.bin"/>
+      </program>
+
+      <program name="apertium-pretransfer"/>
+      <program name="lt-proc -b">
+        <file name="pol-fin.autobil.bin"/>
+      </program>
+      <program name="lrx-proc -m">
+        <file name="pol-fin.autolex.bin"/>
+      </program>
+
+
+      <program name="rtx-proc">
+        <file name="pol-fin.rtx.bin"/>
+      </program>
+
+      <program name="lt-proc $1">
+        <file name="pol-fin.autogen.bin"/>
+      </program>
+      <program name="lt-proc -p">
+        <file name="pol-fin.autopgen.bin"/>
+      </program>
+    </pipeline>
+  </mode>
+</modes>
+
